@@ -9,20 +9,29 @@ export default function Projects () {
       
       {/* Project Card 1 */}
       <ProjectCard
-        title="Project 1: ToDo List App"
-        main="A Node.js & TypeScript based App for managing and organizing your tasks efficiently."
-        demoLink="https://vercel.com/erum-saeed-88s-projects/todo-list"  
-        sourceCodeLink="https://github.com/Erum-Saeed-88/Todo-List-By-Erum" 
-      />
-      
-      {/* Project Card 2 */}
-      <ProjectCard
-        title="Project 2: Interactive Dynamic Resume "
-        main="A TypeScript based Interactive Resume built with HTML & CSS,allowing users to showcase their skills dynamically ."
-        demoLink="https://vercel.com/erum-saeed-88s-projects/dynamic-resume-builder"  
-        sourceCodeLink="https://github.com/Erum-Saeed-88/dynamic-resume-builder" 
+        title="Project 1: ToDo App with AI Chatbot"
+        main="A Next.js, Fast API & NeonDB based App for managing and organizing your tasks efficiently."
+        demoLink="https://todo-ai-chatbot-theta.vercel.app/"  
+        sourceCodeLink="https://github.com/Erum-Saeed-88/Todo-AI-Chatbot.git" 
       />
 
+      {/* Project Card 2 */}
+      <ProjectCard
+        title="Project 2: Charity Website "
+        main="A HTML, Css based multi-pages interactive Website...!"
+        demoLink="https://charity-website-00.netlify.app/"  
+        sourceCodeLink="https://github.com/Erum-Saeed-88/Charity-website.git" 
+      />
+
+      {/* Project Card 3 */}
+      <ProjectCard
+        title="Project 6: Bexon Website"
+        main="A React.js based multi-pages animated website...!"
+        demoLink="https://ubiquitous-croissant-c916a0.netlify.app/"  
+        sourceCodeLink="https://github.com/Erum-Saeed-88/themeforest-website-04.git" 
+      />
+
+      {/* Project Card 4 */}
       <ProjectCard
         title="Project 3: Animated Mobile Website "
         main="An Interactive & Responsive Animated website built with HTML & CSS."
@@ -30,6 +39,7 @@ export default function Projects () {
         sourceCodeLink="https://github.com/Erum-Saeed-88/Animated-Website" 
       />
 
+      {/* Project Card 5 */}
       <ProjectCard
         title="Project 4: Interactive Portfolio"
         main="An Interactive Portfolio built with HTML & CSS,allowing users to showcase their skills."
@@ -37,19 +47,38 @@ export default function Projects () {
         sourceCodeLink="https://github.com/Erum-Saeed-88/SMIT-Portfolio-Assignment" 
       />
 
+      {/* Project Card 6 */}
       <ProjectCard
-        title="Project 5: BMI Calculator"
-        main="A Python based Simple Calculator built with Python & Streamlit."
-        demoLink="https://bmi-calculator-by-erum.streamlit.app/"  
-        sourceCodeLink="https://github.com/Erum-Saeed-88/BMI-Calculator" 
+        title="Project 6: CourSpace Website Landing-page"
+        main="A React.js based animated website...!"
+        demoLink="https://superlative-heliotrope-f18b7c.netlify.app/"  
+        sourceCodeLink="https://github.com/Erum-Saeed-88/courspace-landingpage.git" 
       />
 
+      {/* Project Card 7 */}
       <ProjectCard
-        title="Project 6: Weather Updates Conditions"
-        main="A Javascript based weather website built with HTML, CSS & JAVASCRIPT."
-        demoLink="https://weather-website-02.netlify.app/"  
-        sourceCodeLink="https://github.com/Erum-Saeed-88/weather-updates-website.git" 
+        title="Project 2: Interactive Dynamic Resume "
+        main="A TypeScript based Interactive Resume built with HTML & CSS,allowing users to showcase their skills dynamically ."
+        demoLink="https://vercel.com/erum-saeed-88s-projects/dynamic-resume-builder"  
+        sourceCodeLink="https://github.com/Erum-Saeed-88/dynamic-resume-builder" 
       />
+
+      {/* Project Card 8 */}
+      <ProjectCard
+        title="Project 6: Bexon Website"
+        main="A React.js based multi-pages animated website...!"
+        demoLink="https://ubiquitous-croissant-c916a0.netlify.app/"  
+        sourceCodeLink="https://github.com/Erum-Saeed-88/themeforest-website-04.git" 
+      />
+
+      {/* Project Card 9 */}
+      <ProjectCard
+        title="Project 6: Expence Tracker App"
+        main="A React.js based app...!"
+        demoLink="https://dynamic-youtiao-08870d.netlify.app/"  
+        sourceCodeLink="https://github.com/Erum-Saeed-88/expence-tracker.git" 
+      />
+
 
     </div>
     </div>

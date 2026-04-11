@@ -28,13 +28,13 @@ export default function  Skills  () {
           <span className="p-3 bg-zinc-950 flex items-center justify-center rounded-2xl mb-4 sm:mb-0">
             <FaFigma color="#F24E1E" size={50} />
           </span>
-          <span className="p-3 bg-zinc-950 flex items-center justify-center rounded-2xl mb-4 sm:mb-0">
+          <span className="p-3 bg-violet-950 flex items-center justify-center rounded-2xl mb-4 sm:mb-0">
             <FaGithub color="#FFFFFF" size={50} />
           </span>
-          <span className="p-3 bg-zinc-950 flex items-center justify-center rounded-2xl mb-4 sm:mb-0">
+          <span className="p-3 bg-yellow-300 flex items-center justify-center rounded-2xl mb-4 sm:mb-0">
             <FaPython color="#FFFFFF" size={50} />
           </span>
-          <span className="p-3 bg-zinc-950 flex items-center justify-center rounded-2xl mb-4 sm:mb-0">
+          <span className="p-3 bg-violet-950 flex items-center justify-center rounded-2xl mb-4 sm:mb-0">
             <FaBootstrap color="#FFFFFF" size={50} />
           </span>
           
